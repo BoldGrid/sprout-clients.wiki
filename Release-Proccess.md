@@ -37,5 +37,7 @@ svn checkout https://plugins.svn.wordpress.org/sprout-clients
 ```
 
 In SSH, change to your Git repo directory and run the plugin-deploy.sh bash script with an optional SVN comment.
-`[prodevwes@secure:~$](master)$ ./plugin-deploy.sh "Patch release"`
+```
+[prodevwes@secure:~$](master)$ ./plugin-deploy.sh "Patch release"
+```
 
