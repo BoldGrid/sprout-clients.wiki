@@ -31,7 +31,7 @@ The committers are listed in the Plugin Advanced page.
 
 If you do not have a local copy of the SVN repo, then checkout the remote copy using the following commands:
 
-`mkdir -p ~/svn/wp-plugins/sprout-clients
+`mkdir -p ~/svn/wp-plugins/sprout-clients`
 `cd ~/svn/wp-plugins/`
 `svn checkout https://plugins.svn.wordpress.org/sprout-clients`
 
