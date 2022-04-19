@@ -30,10 +30,11 @@ In order to publish to the WordPress SVN repository, you must have valid credent
 The committers are listed in the Plugin Advanced page.
 
 If you do not have a local copy of the SVN repo, then checkout the remote copy using the following commands:
-
-`mkdir -p ~/svn/wp-plugins/sprout-clients`
-`cd ~/svn/wp-plugins/`
-`svn checkout https://plugins.svn.wordpress.org/sprout-clients`
+```
+mkdir -p ~/svn/wp-plugins/sprout-clients
+cd ~/svn/wp-plugins/
+svn checkout https://plugins.svn.wordpress.org/sprout-clients
+```
 
 In SSH, change to your Git repo directory and run the plugin-deploy.sh bash script with an optional SVN comment.
 `[prodevwes@secure:~$](master)$ ./plugin-deploy.sh "Patch release"`
