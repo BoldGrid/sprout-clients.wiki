@@ -36,8 +36,16 @@ cd ~/svn/wp-plugins/
 svn checkout https://plugins.svn.wordpress.org/sprout-clients
 ```
 
-In SSH, change to your Git repo directory and run the plugin-deploy.sh bash script with an optional SVN comment.
+If you want to configure Git credential storage to save your username and password:
 ```
-[prodevwes@secure:~$](master)$ ./plugin-deploy.sh "Patch release"
+git config --global credential.helper store
+```
+
+In SSH, create, clone, and change to your Git repo directory and run the plugin-deploy.sh bash script with an optional SVN comment.
+```
+mkdir -m 0700 ~/repos
+cd ~/repos/
+git clone https://github.com/BoldGrid/sprout-clients.git
+./plugin-deploy.sh "Patch release"
 ```
 
